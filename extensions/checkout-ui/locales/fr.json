@@ -1,0 +1,18 @@
+{
+  "giftOptions": "Options cadeau",
+  "giftOptionsDescription": "Rendez cette commande encore plus spéciale avec un emballage et un message personnel.",
+  "giftWrapLabel": "Ajouter un emballage cadeau",
+  "hidePricesLabel": "Masquer les prix sur le bon de livraison",
+  "giftMessageLabel": "Message cadeau",
+  "giftMessageHint": "{{count}}/200 caractères",
+  "deliveryOptions": "Préférences de livraison",
+  "deliveryOptionsDescription": "Indiquez-nous comment vous souhaitez recevoir cette commande.",
+  "callBeforeDeliveryLabel": "M'appeler avant la livraison",
+  "deliveryNoteLabel": "Instructions de livraison",
+  "deliveryNoteHint": "ex. : Laisser au concierge, livrer après 18 h",
+  "trustHeading": "Achetez en toute confiance",
+  "trustReturn": "Retours 7 jours",
+  "trustPackaging": "Emballage soigné",
+  "trustSupport": "Assistance chat",
+  "attributeChangesNotSupported": "Ces options ne peuvent pas être mises à jour dans ce paiement."
+}

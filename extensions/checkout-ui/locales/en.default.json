@@ -1,0 +1,18 @@
+{
+  "giftOptions": "Gift options",
+  "giftOptionsDescription": "Make this order extra special with wrapping and a personal note.",
+  "giftWrapLabel": "Add gift wrapping",
+  "hidePricesLabel": "Hide prices on the packing slip",
+  "giftMessageLabel": "Gift message",
+  "giftMessageHint": "{{count}}/200 characters",
+  "deliveryOptions": "Delivery preferences",
+  "deliveryOptionsDescription": "Tell us how you'd like this order delivered.",
+  "callBeforeDeliveryLabel": "Call me before delivery",
+  "deliveryNoteLabel": "Delivery instructions",
+  "deliveryNoteHint": "e.g. Leave with the concierge, deliver after 6 PM",
+  "trustHeading": "Shop with confidence",
+  "trustReturn": "7-day returns",
+  "trustPackaging": "Careful packaging",
+  "trustSupport": "Chat support",
+  "attributeChangesNotSupported": "These options can't be updated in this checkout."
+}
