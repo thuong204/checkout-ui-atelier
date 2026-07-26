@@ -14,5 +14,12 @@
   "trustReturn": "7-day returns",
   "trustPackaging": "Careful packaging",
   "trustSupport": "Chat support",
-  "attributeChangesNotSupported": "These options can't be updated in this checkout."
+  "attributeChangesNotSupported": "These options can't be updated in this checkout.",
+  "thankYouTitle": "Thank you for your order!",
+  "thankYouSubtitle": "We've received your payment and are getting your order ready.",
+  "orderNumberLabel": "Order number",
+  "firstOrderHeading": "Welcome!",
+  "firstOrderMessage": "Thanks for your first order with us — we're glad you're here.",
+  "nextStepsHeading": "What happens next",
+  "nextStepsMessage": "You'll get an order confirmation email shortly. We'll notify you again when your package ships."
 }

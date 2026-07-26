@@ -14,5 +14,12 @@
   "trustReturn": "Retours 7 jours",
   "trustPackaging": "Emballage soigné",
   "trustSupport": "Assistance chat",
-  "attributeChangesNotSupported": "Ces options ne peuvent pas être mises à jour dans ce paiement."
+  "attributeChangesNotSupported": "Ces options ne peuvent pas être mises à jour dans ce paiement.",
+  "thankYouTitle": "Merci pour votre commande !",
+  "thankYouSubtitle": "Nous avons reçu votre paiement et préparons votre commande.",
+  "orderNumberLabel": "Numéro de commande",
+  "firstOrderHeading": "Bienvenue !",
+  "firstOrderMessage": "Merci pour votre première commande — ravis de vous compter parmi nous.",
+  "nextStepsHeading": "Prochaines étapes",
+  "nextStepsMessage": "Vous recevrez bientôt un e-mail de confirmation. Nous vous préviendrons à nouveau lors de l'expédition."
 }
